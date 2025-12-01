@@ -1,0 +1,49 @@
+{
+  "active_provider": "groq",
+  "active_embedding_provider": "huggingface",
+  "providers": {
+    "google": {
+      "api_key": "",
+      "model_name": "gemini-1.5-flash"
+    },
+    "azure": {
+      "api_key": "",
+      "endpoint": "",
+      "deployment_name": "",
+      "api_version": "2023-05-15"
+    },
+    "groq": {
+      "api_key": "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",
+      "model_name": "openai/gpt-oss-20b"
+    },
+    "openai": {
+      "api_key": "",
+      "model_name": "gpt-4-turbo"
+    },
+    "aws": {
+      "aws_access_key_id": "",
+      "aws_secret_access_key": "",
+      "region_name": "us-east-1",
+      "model_id": "anthropic.claude-3-sonnet-20240229-v1:0"
+    }
+  },
+  "embedding_providers": {
+    "google": {
+      "api_key": "",
+      "model_name": "models/embedding-001"
+    },
+    "openai": {
+      "api_key": "",
+      "model_name": "text-embedding-3-small"
+    },
+    "huggingface": {
+      "model_name": "all-MiniLM-L6-v2"
+    },
+    "aws": {
+      "aws_access_key_id": "",
+      "aws_secret_access_key": "",
+      "region_name": "us-east-1",
+      "model_id": "amazon.titan-embed-text-v1"
+    }
+  }
+}
