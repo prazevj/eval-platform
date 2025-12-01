@@ -13,7 +13,7 @@
       "api_version": "2023-05-15"
     },
     "groq": {
-      "api_key": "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",
+      "api_key": "",
       "model_name": "openai/gpt-oss-20b"
     },
     "openai": {
