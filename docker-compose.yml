@@ -1,0 +1,39 @@
+version: '3.8'
+
+services:
+  agentic-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: agentic-workflow-app
+    ports:
+      - "8501:8501"
+    volumes:
+      # Persist vector database
+      - ./data/chromadb:/app/data/chromadb
+      # Persist uploaded files
+      - ./data/uploads:/app/data/uploads
+      # Mount .env file (create from .env.template first)
+      - ./.env:/app/.env:ro
+    environment:
+      # These can override .env file if needed
+      - LANGFUSE_HOST=${LANGFUSE_HOST:-https://cloud.langfuse.com}
+      - DEFAULT_LLM_PROVIDER=${DEFAULT_LLM_PROVIDER:-azure}
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+    restart: unless-stopped
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://localhost:8501/_stcore/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    networks:
+      - agentic-network
+
+networks:
+  agentic-network:
+    driver: bridge
+
+volumes:
+  chromadb-data:
+  upload-data:

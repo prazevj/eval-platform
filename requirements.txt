@@ -1,0 +1,46 @@
+# Core Framework
+streamlit>=1.30.0
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Langfuse - Observability & Tracing (Latest Version)
+langfuse>=2.50.0
+
+# Agent Frameworks
+langgraph>=0.2.0
+langchain>=0.1.0
+langchain-community>=0.0.13
+crewai>=0.28.0
+crewai-tools>=0.2.0
+
+# LLM Providers
+openai>=1.10.0  # For Azure OpenAI
+google-generativeai>=0.3.0  # Google Gemini
+cohere>=4.40.0  # Cohere
+
+# Vector Database
+chromadb>=0.4.22
+langchain-chroma>=0.1.0
+
+# PDF Processing for RAG
+PyPDF2>=3.0.0
+pdfplumber>=0.10.0
+pypdf>=3.17.0
+
+# Document Processing & Embeddings
+sentence-transformers>=2.2.2
+tiktoken>=0.5.2
+
+# MCP Integration
+httpx>=0.25.0
+websockets>=12.0
+
+# Utilities
+tenacity>=8.2.3  # Retry logic
+aiofiles>=23.2.1  # Async file operations
+loguru>=0.7.2  # Enhanced logging
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
