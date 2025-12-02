@@ -1,0 +1,11 @@
+streamlit
+fastapi
+uvicorn
+sqlmodel
+litellm
+pandas
+plotly
+python-multipart
+httpx
+boto3
+google-generativeai
